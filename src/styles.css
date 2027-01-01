@@ -1,0 +1,205 @@
+/*
+ * Tailwind v4 entry: config lives here, with no tailwind.config.js or PostCSS plugin.
+ * Web fonts are linked in src/routes/__root.tsx, never imported from a remote URL here.
+ */
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+
+  --font-sans: "Figtree", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fraunces", Georgia, serif;
+  --font-board-serif: "Lora", Georgia, serif;
+  --font-board-clean: "Figtree", ui-sans-serif, system-ui, sans-serif;
+  --font-board-handwritten: "Caveat", cursive;
+  --font-board-headline: "Anton", Impact, sans-serif;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+  --color-paper: var(--paper);
+  --color-white: var(--white);
+  --color-ink: var(--ink);
+  --color-soft-ink: var(--soft-ink);
+  --color-plum: var(--plum);
+  --color-lilac: var(--lilac);
+  --color-blush: var(--blush);
+  --color-line: var(--line);
+  --color-alert: var(--alert);
+  --color-butter: var(--butter);
+  --color-sage: var(--sage);
+  --color-sky: var(--sky);
+  --color-clay: var(--clay);
+  --color-midnight: var(--midnight);
+  --color-google-surface: var(--google-surface);
+  --color-google-border: var(--google-border);
+  --color-google-ink: var(--google-ink);
+  --color-google-hover: var(--google-hover);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --shadow-soft: var(--shadow-dreamy);
+}
+
+:root {
+  --radius: 1rem;
+
+  --paper: oklch(0.982815 0.004516 78.298);
+  --white: oklch(1 0 0);
+  --ink: oklch(0.295168 0.047413 307.547);
+  --soft-ink: oklch(0.518866 0.036993 309.587);
+  --plum: oklch(0.470865 0.100579 308.329);
+  --lilac: oklch(0.924071 0.024297 306.954);
+  --blush: oklch(0.916862 0.028287 28.524);
+  --line: oklch(0.917841 0.014184 318.696);
+  --alert: oklch(0.505868 0.141978 15.037);
+  --butter: oklch(0.940586 0.052691 91.774);
+  --sage: oklch(0.910664 0.023476 131.156);
+  --sky: oklch(0.918129 0.019507 240.744);
+  --clay: oklch(0.764653 0.069155 43.994);
+  --midnight: oklch(0.284447 0.049093 293.231);
+
+  /* Google's branding rules fix these for its own sign-in button. */
+  --google-surface: #ffffff;
+  --google-border: #747775;
+  --google-ink: #1f1f1f;
+  --google-hover: #f7f7f7;
+
+  --background: var(--paper);
+  --foreground: var(--ink);
+  --card: var(--white);
+  --card-foreground: var(--ink);
+  --popover: var(--white);
+  --popover-foreground: var(--ink);
+  --primary: var(--plum);
+  --primary-foreground: var(--white);
+  --secondary: var(--lilac);
+  --secondary-foreground: var(--plum);
+  --muted: var(--paper);
+  --muted-foreground: var(--soft-ink);
+  --accent: var(--lilac);
+  --accent-foreground: var(--plum);
+  --destructive: var(--alert);
+  --destructive-foreground: var(--white);
+  --border: var(--line);
+  --input: var(--line);
+  --ring: var(--plum);
+  --chart-1: var(--plum);
+  --chart-2: var(--clay);
+  --chart-3: var(--sage);
+  --chart-4: var(--butter);
+  --chart-5: var(--sky);
+  --sidebar: var(--white);
+  --sidebar-foreground: var(--ink);
+  --sidebar-primary: var(--plum);
+  --sidebar-primary-foreground: var(--white);
+  --sidebar-accent: var(--lilac);
+  --sidebar-accent-foreground: var(--plum);
+  --sidebar-border: var(--line);
+  --sidebar-ring: var(--plum);
+
+  --shadow-dreamy: 0 16px 36px -24px color-mix(in oklab, var(--plum) 32%, transparent);
+  --gallery-wash: linear-gradient(115deg, var(--blush) 0%, var(--lilac) 52%, var(--sky) 100%);
+}
+
+@utility gallery-wash {
+  background-image: var(--gallery-wash);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  html {
+    background-color: var(--color-background);
+    font-family: var(--font-sans);
+  }
+
+  body {
+    min-width: 320px;
+    min-height: 100vh;
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-size: 16px;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background-color: var(--lilac);
+    color: var(--ink);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@keyframes photo-settle {
+  from {
+    opacity: 0;
+    transform: scale(1.04);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes note-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+/* Stands in for turning over when someone prefers less motion. */
+@utility note-fade {
+  animation: note-fade 200ms ease-out both !important;
+}
+
+@utility photo-settle {
+  animation: photo-settle 250ms ease-out both;
+}

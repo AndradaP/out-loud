@@ -1,0 +1,34 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1798150046462,
+      "tag": "0000_create_boards_and_board_photos_rules",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1798150116276,
+      "tag": "0001_boards_no_signed_out_access",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1798152188540,
+      "tag": "0002_sharing_notes_versions_admin",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1798236465466,
+      "tag": "0003_moderation_reviews_and_sharing_blocks",
+      "breakpoints": true
+    }
+  ]
+}

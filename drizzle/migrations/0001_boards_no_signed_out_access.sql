@@ -1,0 +1,1 @@
+REVOKE ALL ON public.boards FROM anon, PUBLIC;
