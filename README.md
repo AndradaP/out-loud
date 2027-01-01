@@ -8,7 +8,7 @@ A calm place to make a vision board. Keep it private, or say it out loud.
 
 ## Why
 
-Goals are easy to write down and easy to forget. Over the holidays in 2026, I made Out Loud, and app that helps you picture the life you want, visualize your goals on a digital vision board, and come back to them anytime. You can share your vision board too if you like. 
+Goals are easy to write down and easy to forget. Over the holidays in 2026, I made Out Loud, an app that helps you picture the life you want, visualize your goals on a digital vision board, and come back to them anytime. You can share your vision board too if you like. 
 
 ## How it works
 
@@ -16,7 +16,7 @@ Start with an empty board and make it yours, like a paper collage. Add photos, w
 
 If you get stuck, open "Need a spark?" for questions across life's dimensions, from values to career and relationships.
 
-To add more detail to your vision, you can write on the back of every photo you add on your board. Those notes stay private unless you choose to show them.
+To add more detail to your vision, you can write on the back of every photo you add to your board. Those notes stay private unless you choose to show them.
 
 You can make new boards anytime and version control your boards, too, allowing you to keep track of shifting goals. 
 
